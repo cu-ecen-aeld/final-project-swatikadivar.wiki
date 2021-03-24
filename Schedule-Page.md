@@ -1,7 +1,7 @@
 # Project Backlog
 
 
-| **Target Milestone | Status | Owner | Issue Link** |
+| **Target Milestone** | **Status** | **Owner** | **Issue Link** |
 | :--- | :--- | :--- | :--- |
 | Sprint1 | ❌ | Disha | |
 | Sprint1 | ❌ | Maitreyee | |
