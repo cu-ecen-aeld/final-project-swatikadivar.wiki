@@ -4,6 +4,7 @@ TBD: Add your project overview, including goals and motivation. Include at least
 ### Project Definition:
 ### Goal:
 ### Motivation:
+### Block Diagram:
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
