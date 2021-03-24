@@ -8,6 +8,7 @@ TBD: Add your project overview, including goals and motivation. Include at least
 
 # Target Build System
 *TBD: Mention whether you plan to use buildroot or Yocto.*
+
 We are going to use buildroot and yocto both of the platforms and will compare the endresult and development difficulties/issues faced during implementation phase.
 
 # Hardware Platform
@@ -19,11 +20,13 @@ As We are implementing server-client system, i will be using two raspberry Pi bo
 
 # Open Source Projects Used
 TBD: **Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.**
+
 We will use RaspberryPi inbuilt open source OS for server application.
 
 
 # Previously Discussed Content
 *TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.*
+
 We are going to use aesdsocket server implementation and also buildroot partially as basis for our project.
 
 
