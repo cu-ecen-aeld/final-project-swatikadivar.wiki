@@ -1,5 +1,6 @@
 # Overview
 A minimal operating system is one that has been stripped of all unnecessary components and provides only the functionality needed for a specific purpose. Minimal OS is particularly is useful in virtualization environments where a trimmed OS can be used to save time and resources in deployment and configuration. Our goal is to build a Minimal OS to support only the required functionalities. We will be implementing an X-server client relationship.
+
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 ### Project Definition:
 ### Goal: 
