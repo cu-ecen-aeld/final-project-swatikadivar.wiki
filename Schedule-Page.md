@@ -1,1 +1,20 @@
-# Schedule Page
+# Project Backlog
+
+### Usage:
+✔️ - type ": heavy_check_mark" without space - this symbol is used to indicate status **complete**.
+🔴 - type ": red_circle" without space - this symbol is used to indicate status **Blocked**.
+❌ - type ": x" without space - this symbol is used to indicate status **not started**.
+🟡 - type ": yellow_circle" without space - this symbol is used to indicate status **In Progress**.
+
+
+| Target Milestone | Status | Owner | Issue Link |
+| :--- | :--- | :--- | :--- |
+| Sprint1 | ❌ | Disha | |
+| Sprint1 | ❌ | Maitreyee | |
+| Sprint1 | ❌ | Swati | |
+| Sprint2 | ❌ | Disha | |
+| Sprint2 | ❌ | Maitreyee | |
+| Sprint2 | ❌ | Swati | |
+| Sprint3 | ❌ | Disha | |
+| Sprint3 | ❌ | Maitreyee | |
+| Sprint3 | ❌ | Swati | |
