@@ -11,7 +11,7 @@ TBD: Add your project overview, including goals and motivation. Include at least
 ### Motivation:
 * Main motive is to implement Minimal OS using *Yocto **and **Buildroot *, to learn about the resources available in Yocto and Buildroot to minimize the image size of OS.
 ### Block Diagram:
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/aesd_blockdiagram.jpg)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar)
 # Target Build System
 *TBD: Mention whether you plan to use Buildroot or Yocto.*
 
