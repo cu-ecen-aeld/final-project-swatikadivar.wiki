@@ -5,13 +5,13 @@
 | :--- | :--- | :--- | :--- |
 | Sprint1 | 🟡 | Disha | [Implement minimal Buildroot package on Client RPi](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/1#issue-842787547) |
 | Sprint1 | 🟡 | Maitreyee | [Implement minimal Buildroot package on Server RPi](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/1#issue-842811357)|
-| Sprint1 | 🟡 | Swati | [Implementing minimal Yocto package on Server RPi](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/1) |
-| Sprint2 | ❌ | Disha | |
-| Sprint2 | ❌ | Maitreyee | |
-| Sprint2 | ❌ | Swati | |
-| Sprint3 | ❌ | Disha | |
-| Sprint3 | ❌ | Maitreyee | |
-| Sprint3 | ❌ | Swati | |
+| Sprint1 | 🟡 | Swati | [Implement minimal Yocto package on Server RPi](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/1)|
+| Sprint2 | ❌ | Disha | [Figure out headless applications programs and their implementations]()|
+| Sprint2 | ❌ | Maitreyee | [Implement Buildroot Server-Client communication Socket communication program]()|
+| Sprint2 | ❌ | Swati | [Implement Yocto Server-Client communication Socket communication program]()|
+| Sprint3 | ❌ | Disha | [Make client work with both Yocto and Buildroot servers]()|
+| Sprint3 | ❌ | Maitreyee | [Figure out and use x-server commands for Buildroot to handle client application]()|
+| Sprint3 | ❌ | Swati | [Figure out and use x-server commands for Yocto to handle client application]()|
 
 
 ### Status Icons:
