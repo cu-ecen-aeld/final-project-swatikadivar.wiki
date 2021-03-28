@@ -3,9 +3,9 @@
 
 | **Target Milestone** | **Status** | **Owner** | **Issue Link** |
 | :--- | :--- | :--- | :--- |
-| Sprint1 | ❌ | Disha | |
-| Sprint1 | ❌ | Maitreyee | |
-| Sprint1 | ❌ | Swati | |
+| Sprint1 | 🟡 | Disha | [Implement minimal Buildroot package on Server RPi](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/1#issue-842787547) |
+| Sprint1 | 🟡 | Maitreyee | |
+| Sprint1 | 🟡 | Swati | |
 | Sprint2 | ❌ | Disha | |
 | Sprint2 | ❌ | Maitreyee | |
 | Sprint2 | ❌ | Swati | |
