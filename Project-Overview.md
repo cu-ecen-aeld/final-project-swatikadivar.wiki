@@ -41,7 +41,7 @@ We are not using any portion of the project leveraged from other coursework.
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at [BuildrootServer-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
+Buildroot Repository will be hosted at [BuildrootServer-Repo](https://github.com/cu-ecen-5013/final-project-Maitreyee2095.git)
 
 Yocto Repository will be hosted at [YoctoServer-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
 
