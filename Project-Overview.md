@@ -10,56 +10,50 @@ A minimal operating system is one that has been stripped of all unnecessary comp
 ### Block Diagram:
 ![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/Aesd_block_diagram.png)
 # Target Build System
-*TBD: Mention whether you plan to use Buildroot or Yocto.*
 
 We are going to use Buildroot and Yocto both of the platforms and will compare the end result and development difficulties/issues faced during the implementation phase.
 
 # Hardware Platform
-TBD: Mention the hardware platform you plan to use. **Include additional detail about how you plan to support your build platform, including links to the relevant documentation, if not in the list of currently Supported Hardware.**
 
-As We are implementing a server-client system, I will be using two Raspberry Pi boards for my project. One for the server and one for the client.
-
-
+As We are implementing a server-client system, we will be using three Raspberry Pi boards for our project. Two for the servers and one for the client.
 
 # Open Source Projects Used
-TBD: **Mention any open source project content you intend to use with the project, beyond the base platform Buildroot/Yocto packages already used in assignments.**
 
-We will use RaspberryPi inbuilt open-source OS for server-client implementation.
+We will use Yocto and Buildroot packages. On servers, we need to update dependency applications with Yocto and Buildroot packages, which may require to use of open-source implementations. We will update later if we use any.
 
+# Previously Assignment Content
+
+We are not intending to use any assignment content completely. However, as we are building socket communication for server-client implementation, we will refer aesdsocket Assignment content and for building Buildroot & Yocto packages we will refer to related Assignments.
 
 # Previously Discussed Content
-*TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar components either partially or completely.*
 
-We are going to use socket communication for server-client implementation and also Buildroot partially as a basis for our project.
-
+As of now, we are not intending to use previously discussed content. 
 
 # New Content
-**TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.**
 
+New content will include adding applications as described below.
+We are planning to build a minimal Operating System with office applications on a server implemented with the Buildroot package, and another minimal Operating System with e-mailing applications on a server implemented with the Yocto package. 
 
 # Shared Material
-**TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.**
+
+We are not using any portion of the project leveraged from other coursework.
 
 
 # Source Code Organization
-**TBD: Modify the content below:
-Buildroot or Yocto Repository will be hosted at [TBD]
-Application-X code will be hosted in a repository at [TBD]
-We request X additional repositories for application Y and Z.**
 
+Buildroot Repository will be hosted at [BuildrootServer-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
+Yocto Repository will be hosted at [YoctoServer-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
+Client-X code will be hosted in a repository at [Client-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+
 
 
 # Team project members:
-**TBD: List high-level role in the project for each member**
 
-Swati Kadivar:
-
-Disha Modi:
-
-Maitreyee Rao:
+Swati Kadivar: Implementation of Buildroot server and respective client-server communication
+Maitreyee Rao: Implementation of Yocto server and respective client-server communication
+Disha Modi: Implementation of client and necessary server applications.
 
 
 # Schedule Page
