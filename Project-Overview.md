@@ -1,15 +1,12 @@
-# Overview
-A minimal operating system is one that has been stripped of all unnecessary components and provides only the functionality needed for a specific purpose. Minimal OS is particularly is useful in virtualization environments where a trimmed OS can be used to save time and resources in deployment and configuration. Our goal is to build a Minimal OS to support only the required functionalities. We will be implementing an X-server client relationship.
-
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 ### Project Definition:
+A minimal operating system is one that has been stripped of all unnecessary components and provides only the functionality needed for a specific purpose. Minimal OS is particularly is useful in virtualization environments where a trimmed OS can be used to save time and resources in deployment and configuration. Our goal is to build a Minimal OS to support only the required functionalities. We will be implementing an X-server client relationship.
 ### Goal: 
 * Building a Minimal OS using *YOCTO*
 * Building a Minimal OS using *BUILDROOT*
 * Implementing  X server-client relationship
 
 ### Motivation:
-* Main motive is to implement Minimal OS using *Yocto **and **Buildroot *, to learn about the resources available in Yocto and Buildroot to minimize the image size of OS.
+* Main motive is to implement Minimal OS using **Yocto** and **Buildroot**, to learn about the resources available in Yocto and Buildroot to minimize the image size of OS.
 ### Block Diagram:
 ![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/Aesd_block_diagram.png)
 # Target Build System
