@@ -1,9 +1,9 @@
 ### Project Definition:
 A minimal operating system is one that has been stripped of all unnecessary components and provides only the functionality needed for a specific purpose. Minimal OS is particularly is useful in virtualization environments where a trimmed OS can be used to save time and resources in deployment and configuration. Our goal is to build a Minimal OS to support only the required functionalities. We will be implementing an X-server client relationship.
 ### Goal: 
-* Building a Minimal OS using *YOCTO*
-* Building a Minimal OS using *BUILDROOT*
-* Implementing  X server-client relationship
+* Building a Minimal OS using **YOCTO**
+* Building a Minimal OS using **BUILDROOT**
+* Implementing  X-client, server applications and server-client relationship
 
 ### Motivation:
 * Main motive is to implement Minimal OS using **Yocto** and **Buildroot**, to learn about the resources available in Yocto and Buildroot to minimize the image size of OS.
@@ -42,7 +42,9 @@ We are not using any portion of the project leveraged from other coursework.
 # Source Code Organization
 
 Buildroot Repository will be hosted at [BuildrootServer-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
+
 Yocto Repository will be hosted at [YoctoServer-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
+
 Client-X code will be hosted in a repository at [Client-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
 
 # Group Overview
@@ -50,7 +52,9 @@ Client-X code will be hosted in a repository at [Client-Repo](https://github.com
 ### Team project members:
 
 Swati Kadivar: Implementation of Buildroot server and respective client-server communication
+
 Maitreyee Rao: Implementation of Yocto server and respective client-server communication
+
 Disha Modi: Implementation of client and necessary server applications.
 
 
