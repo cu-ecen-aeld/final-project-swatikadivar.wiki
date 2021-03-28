@@ -51,9 +51,9 @@ Client-X code will be hosted in a repository at [Client-Repo](https://github.com
 
 ### Team project members:
 
-Swati Kadivar: Implementation of Buildroot server and respective client-server communication
+Swati Kadivar: Implementation of Yocto server and respective client-server communication
 
-Maitreyee Rao: Implementation of Yocto server and respective client-server communication
+Maitreyee Rao: Implementation of Buildroot server and respective client-server communication
 
 Disha Modi: Implementation of client and necessary server applications.
 
