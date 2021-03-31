@@ -43,7 +43,7 @@ We are not using any portion of the project leveraged from other coursework.
 
 Buildroot Repository will be hosted at [BuildrootServer-Repo](https://github.com/cu-ecen-5013/final-project-Maitreyee2095.git)
 
-Yocto Repository will be hosted at [YoctoServer-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
+Yocto Repository will be hosted at [YoctoServer-Repo](https://github.com/cu-ecen-5013/final-project-swatikadivar.git)
 
 Client-X code will be hosted in a repository at [Client-Repo](https://github.com/cu-ecen-5013/final-project-modi-disha.git)
 
