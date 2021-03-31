@@ -8,7 +8,7 @@ A minimal operating system is one that has been stripped of all unnecessary comp
 ### Motivation:
 * Main motive is to implement Minimal OS using **Yocto** and **Buildroot**, to learn about the resources available in Yocto and Buildroot to minimize the image size of OS.
 ### Block Diagram:
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/Aesd_block_diagram.png)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/aesd%20block%20diagram.jpg)
 # Target Build System
 
 We are going to use Buildroot and Yocto both of the platforms and will compare the end result and development difficulties/issues faced during the implementation phase.
