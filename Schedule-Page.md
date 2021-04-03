@@ -8,7 +8,7 @@
 | Sprint1 | 🟡 | Swati | [Implement minimal Yocto package on Server RPi](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/1)|
 | Sprint2 | ❌ | Disha | [Figure out headless applications programs and their implementations]()|
 | Sprint2 | ❌ | Maitreyee | [Implement Buildroot Server-Client communication Socket communication program]()|
-| Sprint2 | ❌ | Swati | [Implement Yocto Server-Client communication Socket communication program]()|
+| Sprint2 | ❌ | Swati | [Establish Wifi connection with Yocto image on RPi server]()|
 | Sprint3 | ❌ | Disha | [Make client work with both Yocto and Buildroot servers]()|
 | Sprint3 | ❌ | Maitreyee | [Figure out and use x-server commands for Buildroot to handle client application]()|
 | Sprint3 | ❌ | Swati | [Figure out and use x-server commands for Yocto to handle client application]()|
