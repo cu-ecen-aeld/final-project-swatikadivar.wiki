@@ -9,7 +9,7 @@
 | Sprint2 | 🟡 | Disha | [Make X11 server-client communication and headless applications programs working](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/2#issue-849777021)|
 | Sprint2 | 🟡 | Disha | [Socket communication code for Client](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/3)|
 | Sprint2 | 🟡  | Maitreyee | [Implement Buildroot X-Server and add headless applications to server](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/2)|
-| Sprint2 | 🟡  | Swati | [Implement Yocto X-Server and add headless applications to server](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/3)|
+| Sprint2 | 🟡  | Swati | [Implement pseudo sensors and write socket server script](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/3)|
 | Sprint3 | ❌ | Disha | [Make client work with both Yocto and Buildroot servers]()|
 | Sprint3 | ❌ | Maitreyee | [Figure out and use x-server commands for Buildroot to handle client application]()|
 | Sprint3 | ❌ | Swati | [Figure out and use x-server commands for Yocto to handle client application]()|
