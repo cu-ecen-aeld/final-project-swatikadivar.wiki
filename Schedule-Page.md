@@ -10,7 +10,7 @@
 | Sprint2 | 🟡 | Disha | [Socket communication code for Client](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/3)|
 | Sprint2 | 🟡  | Maitreyee | [Implement Buildroot X-Server and add headless applications to server](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/2)|
 | Sprint2 | 🟡  | Swati | [Implement pseudo sensors](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/3)|
-| Sprint2 | 🟡  | Swati | [write socket server script](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/6)|
+| Sprint2 | 🟡  | Swati | [Implement socket server and validate with socket client](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/6)|
 | Sprint3 | ❌ | Disha | [Make client work with both Yocto and Buildroot servers]()|
 | Sprint3 | ❌ | Maitreyee | [Figure out and use x-server commands for Buildroot to handle client application]()|
 | Sprint3 | ❌ | Swati | [Figure out how to communicate socket server installed in Yocto image with client application of buildroot]()|
