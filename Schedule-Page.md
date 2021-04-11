@@ -13,7 +13,7 @@
 | Sprint2 | 🟡  | Swati | [Implement socket server and validate with socket client](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/6)|
 | Sprint3 | ❌ | Disha | [Make client work with both Yocto and Buildroot servers]()|
 | Sprint3 | ❌ | Maitreyee | [Figure out and use x-server commands for Buildroot to handle client application]()|
-| Sprint3 | ❌ | Swati | [Figure out how to communicate socket server installed in Yocto image with client application of buildroot]()|
+| Sprint3 | ❌ | Swati | [Debugging with GDB on yocto](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/8)|
 
 
 ### Status Icons:
