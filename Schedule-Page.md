@@ -15,7 +15,7 @@
 | Sprint2 | ✔️ | Swati | [Restructure Project Workspace](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/4)
 | Sprint2 | ✔️ | Swati | [Implement pseudo sensors](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/3)|
 | Sprint2 | ✔️ | Swati | [Implement socket server and validate with socket client](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/6)|
-| Sprint3 | 🟡 | Disha | [Write I2C drivers using ioctl read and write](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/4)|
+| Sprint3 | 🟡 | Disha | [Implement I2C drivers using ioctl read and write in kernel space](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/4)|
 | Sprint3 | 🟡 | Maitreyee | [Interface I2C sensor with buildroot](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/5)|
 | Sprint3 | 🟡 | Swati | [Implement multithreading for multiple pseudo sensors](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/7)
 | Sprint3 | 🟡 | Swati | [Debugging with GDB on yocto](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/8)|
