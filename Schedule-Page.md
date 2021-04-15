@@ -18,7 +18,8 @@
 | Sprint3 | 🟡 | Disha | [Implement I2C drivers using ioctl read and write in kernel space](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/4)|
 | Sprint3 | 🟡 | Maitreyee | [Interface I2C sensor with buildroot](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/5)|
 | Sprint3 | 🟡 | Swati | [Implement multithreading for multiple pseudo sensors](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/7)
-| Sprint3 | 🟡 | Swati | [Debugging with GDB on yocto](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/8)|
+| Sprint3 | 🟡 | Swati | [Adding new meta layer to interface gpio](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/9)|
+| Sprint3 | 🟡 | Swati | [Add LCD interfacing to alert for beyond threshold readings](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/10)
 
 
 ### Status Icons:
