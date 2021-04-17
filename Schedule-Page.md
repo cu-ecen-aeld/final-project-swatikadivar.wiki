@@ -19,7 +19,7 @@
 | Sprint3 | ✔️ | Maitreyee |[Implement Buildroot X-Client and add headless applications to server](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/2)|
 | Sprint3 | ✔️ | Maitreyee | [Interface GPIO sensor with buildroot](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/6)|
 | Sprint3 | 🟡 | Maitreyee | [Interface I2C sensor with buildroot](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/5)|
-| Sprint3 | 🟡 | Swati | [Implement multithreading for multiple pseudo sensors](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/7)
+| Sprint3 | ✔️ | Swati | [Implement multithreading for multiple pseudo sensors](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/7)
 | Sprint3 | 🟡 | Swati | [Adding new meta layer to interface gpio](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/9)|
 | Sprint3 | 🟡 | Swati | [Add LCD interfacing to alert for beyond threshold readings](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/10)
 | Sprint3 | ✔️ | Disha | [i2cdetect command is not detecting i2c sensor](https://github.com/cu-ecen-5013/final-project-modi-disha/commit/f241688dc26b9e8d1a38af1ae8843430ee9ea376)|
