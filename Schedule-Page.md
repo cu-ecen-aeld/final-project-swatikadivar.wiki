@@ -21,8 +21,8 @@
 | Sprint3 | 🟡 | Swati | [Adding new meta layer to interface gpio](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/9)|
 | Sprint3 | 🟡 | Swati | [Add LCD interfacing to alert for beyond threshold readings](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/10)
 | Sprint3 | ✔️ | Disha | [i2cdetect command is not detecting i2c sensor](https://github.com/cu-ecen-5013/final-project-modi-disha/commit/f241688dc26b9e8d1a38af1ae8843430ee9ea376)|
-| Sprint3 | 🟡 | Disha | [Implement Inter-process Communication using posix Message Queue on raspberry pi model 3 b flashed with buildroot-linux](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/6)|
-| Sprint3 | 🟡 | Disha | [Integration of sensors implementation and actuators implementation in socket communication code](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/7)|
+| Sprint3 | ✔️ | Disha | [Implement Inter-process Communication using posix Message Queue on raspberry pi model 3 b flashed with buildroot-linux](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/6)|
+| Sprint3 | ✔️ | Disha | [Integration of sensors implementation and actuators implementation in socket communication code](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/7)|
 
 ### Status Icons:
 ✔️ - type ": heavy_check_mark" without space - this symbol is used to indicate status **complete**.
