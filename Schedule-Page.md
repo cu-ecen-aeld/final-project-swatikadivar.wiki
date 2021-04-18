@@ -7,7 +7,6 @@
 | Sprint1 | ✔️ | Maitreyee | [Implement minimal Buildroot package on Server RPi](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/1#issue-842811357)|
 | Sprint1 | ✔️ | Swati | [Implement minimal Yocto package on Server RPi](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/1)|
 | Sprint1 | 🔴 | Swati | [Facing issues while establishing Wifi on RPi with Yocto image](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/5)
-| Sprint2 | 🔴 | Disha | [Make X11 server-client communication and headless applications programs working](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/2#issue-849777021)|
 | Sprint2 | ✔️ | Disha | [Socket communication code for Client](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/3)|
 | Sprint2 | ✔️ | Maitreyee | [Implement Buildroot X-Client and add headless applications to server](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/2)|
 | Sprint2 | ✔️ | Maitreyee | [Implement Server program for socket communication](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/3)|
