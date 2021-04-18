@@ -12,7 +12,7 @@ A minimal operating system is one that has been stripped of all unnecessary comp
 * Implementing Interprocess communication
 * I2C , GPIO drivers.
 ### Block Diagram:
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/aesd%20block%20diagram.jpg)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/updated_block_dia.PNG)
 # Target Build System
 
 We are going to use Buildroot and Yocto both of the platforms and will compare the end result and development difficulties/issues faced during the implementation phase.
