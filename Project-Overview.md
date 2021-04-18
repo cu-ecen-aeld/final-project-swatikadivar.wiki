@@ -35,7 +35,10 @@ We will be implementing Inter-process communication using mqueue that was previo
 # New Content
 
 New content will include adding applications as described below.
-We are planning to build a minimal Operating System for client with X-client that could be accessed by X-server that's remote. 
+
+We are planning to build a minimal Operating System for client with X-client that could be accessed by X-server that's remote.
+
+We will be adding various sensors interfacing with RPi servers and LCD and LEDs with RPi Client.
 
 # Shared Material
 
