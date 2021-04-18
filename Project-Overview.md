@@ -54,11 +54,20 @@ Client-X code will be hosted in a repository at [Client-Repo](https://github.com
 
 ### Team project members:
 
-Swati Kadivar: Implementation of Yocto server and respective client-server communication
+Swati Kadivar: 
+* Implementation of Yocto socket server and respective client-server communication. 
+* Add LCD interface at Client end to print alert for beyond threshold data received from sensors connected to servers.
+* Add LED interface for all individual sensors to indicate beyond threshold data received from sensors.
 
-Maitreyee Rao: Implementation of Buildroot server and respective client-server communication
+Maitreyee Rao: 
+* Implementation of Buildroot socket server and respective client-server communication.
+* Interface GPIO sensors(Ultrasonic sensor) with buildroot.
+* Implement X-client X-server communication.
 
-Disha Modi: Implementation of client and necessary server applications.
+Disha Modi: 
+* Implementation of Buildroot client and respective client-server communication.
+* Implement inter-process communication using message-queue.
+* Interface i2c sensor with socket server.
 
 
 # Schedule Page
