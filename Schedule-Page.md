@@ -23,7 +23,7 @@
 | Sprint3 | 🟡 | Maitreyee | [Interface I2C sensor with buildroot](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/issues/5)|
 | Sprint3 | ✔️ | Swati | [Implement multithreading for multiple pseudo sensors](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/7)
 | Sprint3 | ✔️ | Swati | [Adding new meta layer to interface LEDs using gpio](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/9)|
-| Sprint3 | 🟡 | Swati | [Add LCD interfacing to alert for beyond threshold readings](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/10)
+| Sprint3 | ✔️ | Swati | [Add LCD interfacing to alert for beyond threshold readings](https://github.com/cu-ecen-5013/final-project-swatikadivar/issues/10)
 | Sprint3 | 🟡 | Disha, Maitreyee, Swati | [Integration of sensors implementation and actuators implementation in socket communication code](https://github.com/cu-ecen-5013/final-project-modi-disha/issues/7)|
 
 ### Status Icons:
