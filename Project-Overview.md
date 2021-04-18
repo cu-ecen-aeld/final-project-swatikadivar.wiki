@@ -1,12 +1,16 @@
 ### Project Definition:
-A minimal operating system is one that has been stripped of all unnecessary components and provides only the functionality needed for a specific purpose. Minimal OS is particularly is useful in virtualization environments where a trimmed OS can be used to save time and resources in deployment and configuration. Our goal is to build a Minimal OS to support only the required functionalities. We will be implementing an X-server client relationship.
+A minimal operating system is one that has been stripped of all unnecessary components and provides only the functionality needed for a specific purpose. Minimal OS is particularly is useful in virtualization environments where a trimmed OS can be used to save time and resources in deployment and configuration. Our goal is to build a Minimal OS to support only the required functionalities. We will be implementing a socket client relationship in which we will have two servers with four sensors. The data from the sensors will be sent over socket to the client. The client will send alerts based on thresholds of the sensors. Client will implement inter-process communication to utilize shared memory functionality with LCD interfacing.Client will also run X-client and the data can be accessed by X-server running on Windows or Ubuntu remotely.
 ### Goal: 
 * Building a Minimal OS using **YOCTO**
 * Building a Minimal OS using **BUILDROOT**
+* Implementing I2C,GPIO driver
+* Implementing inter-process communication
 * Implementing  X-client, server applications and server-client relationship
 
 ### Motivation:
 * Main motive is to implement Minimal OS using **Yocto** and **Buildroot**, to learn about the resources available in Yocto and Buildroot to minimize the image size of OS.
+* Implementing Interprocess communication
+* I2C , GPIO drivers.
 ### Block Diagram:
 ![Block Diagram](https://github.com/cu-ecen-5013/final-project-swatikadivar/blob/master/aesd%20block%20diagram.jpg)
 # Target Build System
@@ -23,16 +27,15 @@ We will use Yocto and Buildroot packages. On servers, we need to update dependen
 
 # Previously Assignment Content
 
-We are not intending to use any assignment content completely. However, as we are building socket communication for server-client implementation, we will refer aesdsocket Assignment content and for building Buildroot & Yocto packages we will refer to related Assignments.
+We will be implementing Socket server learnt in previous assignment. However, as we are building socket communication for server-client implementation, we will refer aesdsocket Assignment content and for building Buildroot & Yocto packages we will refer to related Assignments.
 
 # Previously Discussed Content
-
-As of now, we are not intending to use previously discussed content. 
+We will be implementing Inter-process communication using mqueue that was previously discussed in lectures. 
 
 # New Content
 
 New content will include adding applications as described below.
-We are planning to build a minimal Operating System with office applications on a server implemented with the Buildroot package, and another minimal Operating System with e-mailing applications on a server implemented with the Yocto package. 
+We are planning to build a minimal Operating System for client with X-client that could be accessed by X-server that's remote. 
 
 # Shared Material
 
