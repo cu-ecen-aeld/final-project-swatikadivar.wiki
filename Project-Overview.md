@@ -61,6 +61,7 @@ Swati Kadivar:
 * Implementation of Yocto socket server and respective client-server communication. 
 * Add LCD interface at Client end to print alert for beyond threshold data received from sensors connected to servers.
 * Add LED interface for all individual sensors to indicate beyond threshold data received from sensors.
+* Demo Video Wiki page [Link](https://github.com/cu-ecen-5013/final-project-swatikadivar/wiki/Swati's-Final-Project-Demo).
 
 Maitreyee Rao: 
 * Implementation of Buildroot socket server and respective client-server communication.
