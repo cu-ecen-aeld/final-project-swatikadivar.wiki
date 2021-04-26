@@ -78,7 +78,7 @@ Disha Modi:
 # Schedule Page
 [Link to Schedule Page](https://github.com/cu-ecen-5013/final-project-swatikadivar/wiki/Schedule-Page)
 
-# Demo Video Wiki Pages:
+# Student Video Demos:
 * [Maitreyee Rao's Wiki page for Demo](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/wiki/Maitreyee's-Final-Project-Demo).
 * [Swati Kadivar's Wiki page for Demo](https://github.com/cu-ecen-5013/final-project-swatikadivar/wiki/Swati's-Final-Project-Demo).
 * [Disha Modi's Wiki page for Demo](https://github.com/cu-ecen-5013/final-project-modi-disha/wiki/Disha's-Final-Project-Video).
