@@ -81,5 +81,5 @@ Disha Modi:
 
 # Future expansion
 
-In future, we can add specific applications to both buildroot and Yocto servers and can control them from client side using GUI interface.
-Also in current project, pseudo sensors are implemented on Yocto server. We can interface actual sensors in place of those pseudo sensors.
+* In future, we can add specific applications to both buildroot and Yocto servers and can control them from client side using GUI interface.
+* In current project, pseudo sensors are implemented on Yocto server. We can interface actual sensors in place of those pseudo sensors.
