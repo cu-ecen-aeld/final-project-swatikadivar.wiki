@@ -63,22 +63,25 @@ Swati Kadivar:
 * Implementation of Yocto socket server and respective client-server communication. 
 * Add LCD interface at Client end to print alert for beyond threshold data received from sensors connected to servers.
 * Add LED interface for all individual sensors to indicate beyond threshold data received from sensors.
-* Demo Video Wiki page [Link](https://github.com/cu-ecen-5013/final-project-swatikadivar/wiki/Swati's-Final-Project-Demo).
 
 Maitreyee Rao: 
 * Implementation of Buildroot socket server and respective client-server communication.
 * Interface GPIO sensors(Ultrasonic sensor) with buildroot.
 * Implement X-client X-server communication.
-* Demo video wiki page [Link](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/wiki/Maitreyee's-Final-Project-Demo).
 
 Disha Modi: 
 * Implementation of Buildroot client and respective client-server communication.
 * Implement inter-process communication using message-queue.
 * Interface i2c sensor with socket server.
-* Demo video wiki page [Link](https://github.com/cu-ecen-5013/final-project-modi-disha/wiki/Disha's-Final-Project-Video).
+
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/cu-ecen-5013/final-project-swatikadivar/wiki/Schedule-Page)
+
+# Demo Video Wiki Pages:
+[Maitreyee Rao's Wiki page for Demo](https://github.com/cu-ecen-5013/final-project-Maitreyee2095/wiki/Maitreyee's-Final-Project-Demo).
+[Swati Kadivar's Wiki page for Demo]((https://github.com/cu-ecen-5013/final-project-swatikadivar/wiki/Swati's-Final-Project-Demo).
+[Disha Modi's Wiki page for Demo](https://github.com/cu-ecen-5013/final-project-modi-disha/wiki/Disha's-Final-Project-Video).
 
 # Future expansion
 
