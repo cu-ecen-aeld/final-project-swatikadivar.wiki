@@ -77,3 +77,6 @@ Disha Modi:
 # Schedule Page
 [Link to Schedule Page](https://github.com/cu-ecen-5013/final-project-swatikadivar/wiki/Schedule-Page)
 
+# Future expansion
+
+In future, we can add specific applications to both buildroot and Yocto servers and can control them from client side using GUI interface.
