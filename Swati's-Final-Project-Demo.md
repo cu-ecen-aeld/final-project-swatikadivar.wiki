@@ -2,14 +2,12 @@
 This page provides an overview of work done by Swati in AESD Final Project.
 
 # Demo Video Outline
-Find the AESD Final Project Demo video [here](https://drive.google.com/file/d/1jhBlJI243dCGurz7UfcN6aYlXSLUI8OH/view?usp=sharing).
-
-# The Demo video demonstrates:
+See [Video Link](https://drive.google.com/file/d/1jhBlJI243dCGurz7UfcN6aYlXSLUI8OH/view?usp=sharing).
 
 * Establish Yocto environment on Raspberry Pi 3B+
 * Socket Communication between Socket Client and YOCTO Socket Server. I wrote Socet server code and integrated in Yocto image.
-* Added Mutex protection for multithreaded environment of multiple pseudo sensors. 
-* Written LCD and LED interfacing code and integrated them to buildroot client.
+* Developed multithreaded environment of multiple pseudo sensors. 
+* Written LCD and LED interfacing code and integrated them to buildroot client which will show Alert messages for sensors.
 
 # Major Challenges
 My most difficult challenge when implementing this project were:
