@@ -1,5 +1,7 @@
 ### Project Definition:
 A minimal operating system is one that has been stripped of all unnecessary components and provides only the functionality needed for a specific purpose. Minimal OS is particularly is useful in virtualization environments where a trimmed OS can be used to save time and resources in deployment and configuration. Our goal is to build a Minimal OS to support only the required functionalities. We will be implementing a socket client relationship in which we will have two servers with four sensors. The data from the sensors will be sent over socket to the client. The client will send alerts based on thresholds of the sensors. Client will implement inter-process communication to utilize shared memory functionality with LCD interfacing.Client will also run X-client and the data can be accessed by X-server running on Windows or Ubuntu remotely.
+
+
 ### Goal: 
 * Building a Minimal OS using **YOCTO**
 * Building a Minimal OS using **BUILDROOT**
